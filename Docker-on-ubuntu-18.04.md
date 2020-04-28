@@ -32,6 +32,6 @@
 docker pull bnfsoftware/PROJECT_NAME:TAG
 docker kill $(docker ps -q)
 docker rm $(docker ps -a -q)
-sudo docker run --name PROJECT_NAME -d -p 8081:8080 --restart=always --env SQLALCHEMY_DATABASE_URI=XXXXXX -v “/home/data:/private --env GUNICORN_WORKERS=5 bnfsoftware/PROJECT_NAME
+sudo docker run --name PROJECT_NAME -d -p 8081:8080 --restart=always --env SQLALCHEMY_DATABASE_URI=XXXXXX -v “/home/data:/private --env GUNICORN_WORKERS=5 bnfsoftware/PROJECT_NAME:TAG
 
 ```
