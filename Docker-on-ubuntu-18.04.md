@@ -1,0 +1,28 @@
+# Setup
+
+    sudo apt update
+    sudo apt install apt-transport-https ca-certificates curl software-properties-common
+    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+    sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+    sudo apt update
+    apt-cache policy docker-ce
+    sudo apt install docker-ce
+
+## Check status
+
+   sudo systemctl status docker
+
+
+## Create access token on Docker Hub
+
+    sudo docker login --username bnfsoftware
+
+## Pull image
+
+    sudo docker pull bnfsoftware/XXXX:XXXX
+
+## Create container
+
+    sudo docker run --restart=always -d IMAGE_NAME
+
+
