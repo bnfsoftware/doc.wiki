@@ -26,6 +26,9 @@
     sudo docker run --restart=always -d IMAGE_NAME
 
 ## Update image script sh
+
+run with sudo
+
 ```
 #!/bin/sh
 
@@ -35,5 +38,3 @@ docker rm $(docker ps -a -q)
 docker run --name PROJECT_NAME -d -p 8081:8080 --restart=always --env SQLALCHEMY_DATABASE_URI=XXXXXX -v “/home/data:/private --env GUNICORN_WORKERS=5 bnfsoftware/PROJECT_NAME:TAG
 
 ```
-
-run with sudo
