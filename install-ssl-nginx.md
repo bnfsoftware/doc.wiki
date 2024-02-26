@@ -1,3 +1,7 @@
+# Ubuntu 22.10
+
+    sudo apt-get install python3-certbot-nginx
+
 
 # Basic Install
 
